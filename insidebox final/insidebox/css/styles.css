@@ -1,0 +1,82 @@
+body {
+    background-color: #eee;
+}
+.menu li{
+position:relative;
+}
+
+.submenu{
+position:absolute;
+left:100%;
+top:0;
+
+visibility:hidden;
+opacity:0;
+
+background:white;
+padding:10px;
+border-radius:6px;
+
+transition:0.2s;
+}
+
+.menu li:hover .submenu{
+visibility:visible;
+opacity:1;
+}
+/* sidebar layout */
+header{
+    width:250px;
+    height:100vh;
+    background:#f5f5f5;
+    padding:20px;
+}
+
+/* remove bullet points */
+.menu{
+    list-style:none;
+}
+
+/* needed for dropdown positioning */
+.menu li{
+    position:relative;
+}
+
+/* menu links */
+.menu a{
+    display:block;
+    padding:10px;
+    text-decoration:none;
+    color:#333;
+}
+
+/* dropdown submenu */
+.submenu{
+     position:absolute;
+    left:100%;
+    top:0;
+    background:white;
+    width:180px;
+
+    visibility:hidden;
+    opacity:0;
+
+    padding:10px 0;
+    padding-left:0;
+
+    border-radius:6px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+
+    transition:opacity 0.2s ease;
+
+    list-style:none;
+    .submenu li{
+    list-style:none;
+}
+}
+
+/* show dropdown on hover */
+.menu li:hover .submenu{
+    visibility:visible;
+    opacity:1;
+}
